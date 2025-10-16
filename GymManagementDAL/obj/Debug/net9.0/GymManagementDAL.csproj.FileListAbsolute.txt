@@ -1,0 +1,12 @@
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 02\GymManagementSystemSolution\GymManagementDAL\obj\Debug\net9.0\GymManagementDAL.csproj.AssemblyReference.cache
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 02\GymManagementSystemSolution\GymManagementDAL\obj\Debug\net9.0\GymManagementDAL.GeneratedMSBuildEditorConfig.editorconfig
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 02\GymManagementSystemSolution\GymManagementDAL\obj\Debug\net9.0\GymManagementDAL.AssemblyInfoInputs.cache
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 02\GymManagementSystemSolution\GymManagementDAL\obj\Debug\net9.0\GymManagementDAL.AssemblyInfo.cs
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 02\GymManagementSystemSolution\GymManagementDAL\obj\Debug\net9.0\GymManagementDAL.csproj.CoreCompileInputs.cache
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 02\GymManagementSystemSolution\GymManagementDAL\bin\Debug\net9.0\GymManagementDAL.deps.json
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 02\GymManagementSystemSolution\GymManagementDAL\bin\Debug\net9.0\GymManagementDAL.dll
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 02\GymManagementSystemSolution\GymManagementDAL\bin\Debug\net9.0\GymManagementDAL.pdb
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 02\GymManagementSystemSolution\GymManagementDAL\obj\Debug\net9.0\GymManagementDAL.dll
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 02\GymManagementSystemSolution\GymManagementDAL\obj\Debug\net9.0\refint\GymManagementDAL.dll
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 02\GymManagementSystemSolution\GymManagementDAL\obj\Debug\net9.0\GymManagementDAL.pdb
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 02\GymManagementSystemSolution\GymManagementDAL\obj\Debug\net9.0\ref\GymManagementDAL.dll

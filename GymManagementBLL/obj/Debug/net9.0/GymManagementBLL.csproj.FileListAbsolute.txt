@@ -1,0 +1,15 @@
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 02\GymManagementSystemSolution\GymManagementBLL\bin\Debug\net9.0\GymManagementBLL.deps.json
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 02\GymManagementSystemSolution\GymManagementBLL\bin\Debug\net9.0\GymManagementBLL.dll
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 02\GymManagementSystemSolution\GymManagementBLL\bin\Debug\net9.0\GymManagementBLL.pdb
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 02\GymManagementSystemSolution\GymManagementBLL\bin\Debug\net9.0\GymManagementDAL.dll
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 02\GymManagementSystemSolution\GymManagementBLL\bin\Debug\net9.0\GymManagementDAL.pdb
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 02\GymManagementSystemSolution\GymManagementBLL\obj\Debug\net9.0\GymManagementBLL.csproj.AssemblyReference.cache
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 02\GymManagementSystemSolution\GymManagementBLL\obj\Debug\net9.0\GymManagementBLL.GeneratedMSBuildEditorConfig.editorconfig
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 02\GymManagementSystemSolution\GymManagementBLL\obj\Debug\net9.0\GymManagementBLL.AssemblyInfoInputs.cache
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 02\GymManagementSystemSolution\GymManagementBLL\obj\Debug\net9.0\GymManagementBLL.AssemblyInfo.cs
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 02\GymManagementSystemSolution\GymManagementBLL\obj\Debug\net9.0\GymManagementBLL.csproj.CoreCompileInputs.cache
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 02\GymManagementSystemSolution\GymManagementBLL\obj\Debug\net9.0\GymManag.CEDF2700.Up2Date
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 02\GymManagementSystemSolution\GymManagementBLL\obj\Debug\net9.0\GymManagementBLL.dll
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 02\GymManagementSystemSolution\GymManagementBLL\obj\Debug\net9.0\refint\GymManagementBLL.dll
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 02\GymManagementSystemSolution\GymManagementBLL\obj\Debug\net9.0\GymManagementBLL.pdb
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 02\GymManagementSystemSolution\GymManagementBLL\obj\Debug\net9.0\ref\GymManagementBLL.dll

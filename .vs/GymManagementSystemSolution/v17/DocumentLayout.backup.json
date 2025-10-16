@@ -1,0 +1,759 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|f:\\fullstackcourse\\back-end  ( route )\\eng mostafa hany\\07 asp .net mvc\\session 02\\gymmanagementsystemsolution\\gymmanagementdal\\repositories\\classes\\membershiprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\repositories\\classes\\membershiprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|f:\\fullstackcourse\\back-end  ( route )\\eng mostafa hany\\07 asp .net mvc\\session 02\\gymmanagementsystemsolution\\gymmanagementdal\\repositories\\classes\\membersessionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\repositories\\classes\\membersessionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|f:\\fullstackcourse\\back-end  ( route )\\eng mostafa hany\\07 asp .net mvc\\session 02\\gymmanagementsystemsolution\\gymmanagementdal\\repositories\\classes\\memberrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\repositories\\classes\\memberrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|f:\\fullstackcourse\\back-end  ( route )\\eng mostafa hany\\07 asp .net mvc\\session 02\\gymmanagementsystemsolution\\gymmanagementdal\\repositories\\classes\\healthrecordrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\repositories\\classes\\healthrecordrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|f:\\fullstackcourse\\back-end  ( route )\\eng mostafa hany\\07 asp .net mvc\\session 02\\gymmanagementsystemsolution\\gymmanagementdal\\repositories\\classes\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\repositories\\classes\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|f:\\fullstackcourse\\back-end  ( route )\\eng mostafa hany\\07 asp .net mvc\\session 02\\gymmanagementsystemsolution\\gymmanagementdal\\repositories\\classes\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\repositories\\classes\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|f:\\fullstackcourse\\back-end  ( route )\\eng mostafa hany\\07 asp .net mvc\\session 02\\gymmanagementsystemsolution\\gymmanagementdal\\repositories\\interfaces\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\repositories\\interfaces\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|f:\\fullstackcourse\\back-end  ( route )\\eng mostafa hany\\07 asp .net mvc\\session 02\\gymmanagementsystemsolution\\gymmanagementdal\\entities\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\entities\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|f:\\fullstackcourse\\back-end  ( route )\\eng mostafa hany\\07 asp .net mvc\\session 02\\gymmanagementsystemsolution\\gymmanagementdal\\entities\\gymuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\entities\\gymuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|f:\\fullstackcourse\\back-end  ( route )\\eng mostafa hany\\07 asp .net mvc\\session 02\\gymmanagementsystemsolution\\gymmanagementdal\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|f:\\fullstackcourse\\back-end  ( route )\\eng mostafa hany\\07 asp .net mvc\\session 02\\gymmanagementsystemsolution\\gymmanagementdal\\repositories\\classes\\trainerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\repositories\\classes\\trainerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|f:\\fullstackcourse\\back-end  ( route )\\eng mostafa hany\\07 asp .net mvc\\session 02\\gymmanagementsystemsolution\\gymmanagementdal\\repositories\\classes\\sessionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\repositories\\classes\\sessionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|f:\\fullstackcourse\\back-end  ( route )\\eng mostafa hany\\07 asp .net mvc\\session 02\\gymmanagementsystemsolution\\gymmanagementdal\\repositories\\classes\\planrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\repositories\\classes\\planrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD2E6FDA-7C9F-4340-93BE-BF858659009A}|GymManagmentPL\\GymManagmentPL.csproj|f:\\fullstackcourse\\back-end  ( route )\\eng mostafa hany\\07 asp .net mvc\\session 02\\gymmanagementsystemsolution\\gymmanagmentpl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD2E6FDA-7C9F-4340-93BE-BF858659009A}|GymManagmentPL\\GymManagmentPL.csproj|solutionrelative:gymmanagmentpl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD2E6FDA-7C9F-4340-93BE-BF858659009A}|GymManagmentPL\\GymManagmentPL.csproj|f:\\fullstackcourse\\back-end  ( route )\\eng mostafa hany\\07 asp .net mvc\\session 02\\gymmanagementsystemsolution\\gymmanagmentpl\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AD2E6FDA-7C9F-4340-93BE-BF858659009A}|GymManagmentPL\\GymManagmentPL.csproj|solutionrelative:gymmanagmentpl\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|f:\\fullstackcourse\\back-end  ( route )\\eng mostafa hany\\07 asp .net mvc\\session 02\\gymmanagementsystemsolution\\gymmanagementdal\\repositories\\interfaces\\imembershiprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\repositories\\interfaces\\imembershiprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD2E6FDA-7C9F-4340-93BE-BF858659009A}|GymManagmentPL\\GymManagmentPL.csproj|f:\\fullstackcourse\\back-end  ( route )\\eng mostafa hany\\07 asp .net mvc\\session 02\\gymmanagementsystemsolution\\gymmanagmentpl\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AD2E6FDA-7C9F-4340-93BE-BF858659009A}|GymManagmentPL\\GymManagmentPL.csproj|solutionrelative:gymmanagmentpl\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD2E6FDA-7C9F-4340-93BE-BF858659009A}|GymManagmentPL\\GymManagmentPL.csproj|f:\\fullstackcourse\\back-end  ( route )\\eng mostafa hany\\07 asp .net mvc\\session 02\\gymmanagementsystemsolution\\gymmanagmentpl\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD2E6FDA-7C9F-4340-93BE-BF858659009A}|GymManagmentPL\\GymManagmentPL.csproj|solutionrelative:gymmanagmentpl\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|f:\\fullstackcourse\\back-end  ( route )\\eng mostafa hany\\07 asp .net mvc\\session 02\\gymmanagementsystemsolution\\gymmanagementdal\\repositories\\interfaces\\iplanrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\repositories\\interfaces\\iplanrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|f:\\fullstackcourse\\back-end  ( route )\\eng mostafa hany\\07 asp .net mvc\\session 02\\gymmanagementsystemsolution\\gymmanagementdal\\data\\contexts\\gymdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\data\\contexts\\gymdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|f:\\fullstackcourse\\back-end  ( route )\\eng mostafa hany\\07 asp .net mvc\\session 02\\gymmanagementsystemsolution\\gymmanagementdal\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|f:\\fullstackcourse\\back-end  ( route )\\eng mostafa hany\\07 asp .net mvc\\session 02\\gymmanagementsystemsolution\\gymmanagementdal\\entities\\enums\\gender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\entities\\enums\\gender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|f:\\fullstackcourse\\back-end  ( route )\\eng mostafa hany\\07 asp .net mvc\\session 02\\gymmanagementsystemsolution\\gymmanagementdal\\entities\\healthrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\entities\\healthrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|f:\\fullstackcourse\\back-end  ( route )\\eng mostafa hany\\07 asp .net mvc\\session 02\\gymmanagementsystemsolution\\gymmanagementdal\\entities\\membersession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\entities\\membersession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|f:\\fullstackcourse\\back-end  ( route )\\eng mostafa hany\\07 asp .net mvc\\session 02\\gymmanagementsystemsolution\\gymmanagementdal\\entities\\membership.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\entities\\membership.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|f:\\fullstackcourse\\back-end  ( route )\\eng mostafa hany\\07 asp .net mvc\\session 02\\gymmanagementsystemsolution\\gymmanagementdal\\entities\\plan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\entities\\plan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|f:\\fullstackcourse\\back-end  ( route )\\eng mostafa hany\\07 asp .net mvc\\session 02\\gymmanagementsystemsolution\\gymmanagementdal\\entities\\session.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\entities\\session.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|f:\\fullstackcourse\\back-end  ( route )\\eng mostafa hany\\07 asp .net mvc\\session 02\\gymmanagementsystemsolution\\gymmanagementdal\\entities\\specialties.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\entities\\specialties.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|f:\\fullstackcourse\\back-end  ( route )\\eng mostafa hany\\07 asp .net mvc\\session 02\\gymmanagementsystemsolution\\gymmanagementdal\\entities\\trainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\entities\\trainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|f:\\fullstackcourse\\back-end  ( route )\\eng mostafa hany\\07 asp .net mvc\\session 02\\gymmanagementsystemsolution\\gymmanagementdal\\repositories\\interfaces\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\repositories\\interfaces\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|f:\\fullstackcourse\\back-end  ( route )\\eng mostafa hany\\07 asp .net mvc\\session 02\\gymmanagementsystemsolution\\gymmanagementdal\\repositories\\interfaces\\isessionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\repositories\\interfaces\\isessionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|f:\\fullstackcourse\\back-end  ( route )\\eng mostafa hany\\07 asp .net mvc\\session 02\\gymmanagementsystemsolution\\gymmanagementdal\\repositories\\interfaces\\imembersessionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\repositories\\interfaces\\imembersessionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|f:\\fullstackcourse\\back-end  ( route )\\eng mostafa hany\\07 asp .net mvc\\session 02\\gymmanagementsystemsolution\\gymmanagementdal\\repositories\\interfaces\\ihealthrecordrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\repositories\\interfaces\\ihealthrecordrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|f:\\fullstackcourse\\back-end  ( route )\\eng mostafa hany\\07 asp .net mvc\\session 02\\gymmanagementsystemsolution\\gymmanagementdal\\repositories\\interfaces\\itrainerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\repositories\\interfaces\\itrainerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|f:\\fullstackcourse\\back-end  ( route )\\eng mostafa hany\\07 asp .net mvc\\session 02\\gymmanagementsystemsolution\\gymmanagementdal\\repositories\\interfaces\\imemberrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\repositories\\interfaces\\imemberrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|f:\\fullstackcourse\\back-end  ( route )\\eng mostafa hany\\07 asp .net mvc\\session 02\\gymmanagementsystemsolution\\gymmanagementdal\\data\\configurations\\trainerconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\data\\configurations\\trainerconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|f:\\fullstackcourse\\back-end  ( route )\\eng mostafa hany\\07 asp .net mvc\\session 02\\gymmanagementsystemsolution\\gymmanagementdal\\data\\configurations\\sessionconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\data\\configurations\\sessionconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|f:\\fullstackcourse\\back-end  ( route )\\eng mostafa hany\\07 asp .net mvc\\session 02\\gymmanagementsystemsolution\\gymmanagementdal\\data\\configurations\\planconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\data\\configurations\\planconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|f:\\fullstackcourse\\back-end  ( route )\\eng mostafa hany\\07 asp .net mvc\\session 02\\gymmanagementsystemsolution\\gymmanagementdal\\data\\configurations\\membershipconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\data\\configurations\\membershipconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|f:\\fullstackcourse\\back-end  ( route )\\eng mostafa hany\\07 asp .net mvc\\session 02\\gymmanagementsystemsolution\\gymmanagementdal\\data\\configurations\\membersessionconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\data\\configurations\\membersessionconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|f:\\fullstackcourse\\back-end  ( route )\\eng mostafa hany\\07 asp .net mvc\\session 02\\gymmanagementsystemsolution\\gymmanagementdal\\data\\configurations\\memberconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\data\\configurations\\memberconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|f:\\fullstackcourse\\back-end  ( route )\\eng mostafa hany\\07 asp .net mvc\\session 02\\gymmanagementsystemsolution\\gymmanagementdal\\data\\configurations\\healthrecordconfigurtion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\data\\configurations\\healthrecordconfigurtion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|f:\\fullstackcourse\\back-end  ( route )\\eng mostafa hany\\07 asp .net mvc\\session 02\\gymmanagementsystemsolution\\gymmanagementdal\\data\\configurations\\gymuserconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\data\\configurations\\gymuserconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|f:\\fullstackcourse\\back-end  ( route )\\eng mostafa hany\\07 asp .net mvc\\session 02\\gymmanagementsystemsolution\\gymmanagementdal\\data\\configurations\\categoryconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64896892-29CB-414A-A696-6E1010279792}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\data\\configurations\\categoryconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Repositories\\Classes\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Repositories\\Classes\\GenericRepository.cs",
+              "ToolTip": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Repositories\\Classes\\GenericRepository.cs",
+              "RelativeToolTip": "GymManagementDAL\\Repositories\\Classes\\GenericRepository.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAcwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T23:54:21.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MemberRepository.cs",
+              "DocumentMoniker": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Repositories\\Classes\\MemberRepository.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Repositories\\Classes\\MemberRepository.cs",
+              "ToolTip": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Repositories\\Classes\\MemberRepository.cs",
+              "RelativeToolTip": "GymManagementDAL\\Repositories\\Classes\\MemberRepository.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAA6wCkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T16:44:51.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HealthRecordRepository.cs",
+              "DocumentMoniker": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Repositories\\Classes\\HealthRecordRepository.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Repositories\\Classes\\HealthRecordRepository.cs",
+              "ToolTip": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Repositories\\Classes\\HealthRecordRepository.cs",
+              "RelativeToolTip": "GymManagementDAL\\Repositories\\Classes\\HealthRecordRepository.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAwwB8AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T18:42:12.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MemberSessionRepository.cs",
+              "DocumentMoniker": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Repositories\\Classes\\MemberSessionRepository.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Repositories\\Classes\\MemberSessionRepository.cs",
+              "ToolTip": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Repositories\\Classes\\MemberSessionRepository.cs",
+              "RelativeToolTip": "GymManagementDAL\\Repositories\\Classes\\MemberSessionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T18:43:27.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MemberShipRepository.cs",
+              "DocumentMoniker": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Repositories\\Classes\\MemberShipRepository.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Repositories\\Classes\\MemberShipRepository.cs",
+              "ToolTip": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Repositories\\Classes\\MemberShipRepository.cs",
+              "RelativeToolTip": "GymManagementDAL\\Repositories\\Classes\\MemberShipRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T18:45:05.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CategoryRepository.cs",
+              "DocumentMoniker": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Repositories\\Classes\\CategoryRepository.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Repositories\\Classes\\CategoryRepository.cs",
+              "ToolTip": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Repositories\\Classes\\CategoryRepository.cs",
+              "RelativeToolTip": "GymManagementDAL\\Repositories\\Classes\\CategoryRepository.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAwwCIAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T18:40:34.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IGenericRepository.cs",
+              "DocumentMoniker": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Repositories\\Interfaces\\IGenericRepository.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Repositories\\Interfaces\\IGenericRepository.cs",
+              "ToolTip": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Repositories\\Interfaces\\IGenericRepository.cs",
+              "RelativeToolTip": "GymManagementDAL\\Repositories\\Interfaces\\IGenericRepository.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAkAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T23:45:19.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Member.cs",
+              "DocumentMoniker": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Entities\\Member.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Entities\\Member.cs",
+              "ToolTip": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Entities\\Member.cs",
+              "RelativeToolTip": "GymManagementDAL\\Entities\\Member.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T23:48:36.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Entities\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Entities\\BaseEntity.cs",
+              "ToolTip": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Entities\\BaseEntity.cs",
+              "RelativeToolTip": "GymManagementDAL\\Entities\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T12:21:44.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GymUser.cs",
+              "DocumentMoniker": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Entities\\GymUser.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Entities\\GymUser.cs",
+              "ToolTip": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Entities\\GymUser.cs",
+              "RelativeToolTip": "GymManagementDAL\\Entities\\GymUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T14:47:34.222Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TrainerRepository.cs",
+              "DocumentMoniker": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Repositories\\Classes\\TrainerRepository.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Repositories\\Classes\\TrainerRepository.cs",
+              "ToolTip": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Repositories\\Classes\\TrainerRepository.cs",
+              "RelativeToolTip": "GymManagementDAL\\Repositories\\Classes\\TrainerRepository.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAwwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T18:38:37.483Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SessionRepository.cs",
+              "DocumentMoniker": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Repositories\\Classes\\SessionRepository.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Repositories\\Classes\\SessionRepository.cs",
+              "ToolTip": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Repositories\\Classes\\SessionRepository.cs",
+              "RelativeToolTip": "GymManagementDAL\\Repositories\\Classes\\SessionRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T18:49:18.811Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PlanRepository.cs",
+              "DocumentMoniker": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Repositories\\Classes\\PlanRepository.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Repositories\\Classes\\PlanRepository.cs",
+              "ToolTip": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Repositories\\Classes\\PlanRepository.cs",
+              "RelativeToolTip": "GymManagementDAL\\Repositories\\Classes\\PlanRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA1wAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T18:48:15.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagmentPL\\Program.cs",
+              "RelativeDocumentMoniker": "GymManagmentPL\\Program.cs",
+              "ToolTip": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagmentPL\\Program.cs",
+              "RelativeToolTip": "GymManagmentPL\\Program.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAgwEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T20:56:18.458Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagmentPL\\appsettings.json",
+              "RelativeDocumentMoniker": "GymManagmentPL\\appsettings.json",
+              "ToolTip": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagmentPL\\appsettings.json",
+              "RelativeToolTip": "GymManagmentPL\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-11T21:39:08.761Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IMemberShipRepository.cs",
+              "DocumentMoniker": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Repositories\\Interfaces\\IMemberShipRepository.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Repositories\\Interfaces\\IMemberShipRepository.cs",
+              "ToolTip": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Repositories\\Interfaces\\IMemberShipRepository.cs",
+              "RelativeToolTip": "GymManagementDAL\\Repositories\\Interfaces\\IMemberShipRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T18:44:40.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagmentPL\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "GymManagmentPL\\Views\\Home\\Index.cshtml",
+              "ToolTip": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagmentPL\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "GymManagmentPL\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-11T23:25:14.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagmentPL\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "GymManagmentPL\\Controllers\\HomeController.cs",
+              "ToolTip": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagmentPL\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "GymManagmentPL\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAowCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T23:24:51.604Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IPlanRepository.cs",
+              "DocumentMoniker": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Repositories\\Interfaces\\IPlanRepository.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Repositories\\Interfaces\\IPlanRepository.cs",
+              "ToolTip": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Repositories\\Interfaces\\IPlanRepository.cs",
+              "RelativeToolTip": "GymManagementDAL\\Repositories\\Interfaces\\IPlanRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T18:45:54.716Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "GymDbContext.cs",
+              "DocumentMoniker": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Data\\Contexts\\GymDbContext.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Data\\Contexts\\GymDbContext.cs",
+              "ToolTip": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Data\\Contexts\\GymDbContext.cs",
+              "RelativeToolTip": "GymManagementDAL\\Data\\Contexts\\GymDbContext.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAiwBEAAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T14:49:21.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Category.cs",
+              "DocumentMoniker": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Entities\\Category.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Entities\\Category.cs",
+              "ToolTip": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Entities\\Category.cs",
+              "RelativeToolTip": "GymManagementDAL\\Entities\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T13:46:13.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Gender.cs",
+              "DocumentMoniker": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Entities\\Enums\\Gender.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Entities\\Enums\\Gender.cs",
+              "ToolTip": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Entities\\Enums\\Gender.cs",
+              "RelativeToolTip": "GymManagementDAL\\Entities\\Enums\\Gender.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T21:10:19.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "HealthRecord.cs",
+              "DocumentMoniker": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Entities\\HealthRecord.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Entities\\HealthRecord.cs",
+              "ToolTip": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Entities\\HealthRecord.cs",
+              "RelativeToolTip": "GymManagementDAL\\Entities\\HealthRecord.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T12:21:54.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "MemberSession.cs",
+              "DocumentMoniker": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Entities\\MemberSession.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Entities\\MemberSession.cs",
+              "ToolTip": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Entities\\MemberSession.cs",
+              "RelativeToolTip": "GymManagementDAL\\Entities\\MemberSession.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T14:27:37.926Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "MemberShip.cs",
+              "DocumentMoniker": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Entities\\MemberShip.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Entities\\MemberShip.cs",
+              "ToolTip": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Entities\\MemberShip.cs",
+              "RelativeToolTip": "GymManagementDAL\\Entities\\MemberShip.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T14:02:05.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Plan.cs",
+              "DocumentMoniker": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Entities\\Plan.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Entities\\Plan.cs",
+              "ToolTip": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Entities\\Plan.cs",
+              "RelativeToolTip": "GymManagementDAL\\Entities\\Plan.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T12:50:16.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Session.cs",
+              "DocumentMoniker": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Entities\\Session.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Entities\\Session.cs",
+              "ToolTip": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Entities\\Session.cs",
+              "RelativeToolTip": "GymManagementDAL\\Entities\\Session.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAQwCAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T12:55:57.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Specialties.cs",
+              "DocumentMoniker": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Entities\\Specialties.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Entities\\Specialties.cs",
+              "ToolTip": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Entities\\Specialties.cs",
+              "RelativeToolTip": "GymManagementDAL\\Entities\\Specialties.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T21:09:40.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Trainer.cs",
+              "DocumentMoniker": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Entities\\Trainer.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Entities\\Trainer.cs",
+              "ToolTip": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Entities\\Trainer.cs",
+              "RelativeToolTip": "GymManagementDAL\\Entities\\Trainer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T13:54:16.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ICategoryRepository.cs",
+              "DocumentMoniker": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Repositories\\Interfaces\\ICategoryRepository.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Repositories\\Interfaces\\ICategoryRepository.cs",
+              "ToolTip": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Repositories\\Interfaces\\ICategoryRepository.cs",
+              "RelativeToolTip": "GymManagementDAL\\Repositories\\Interfaces\\ICategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T18:39:46.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ISessionRepository.cs",
+              "DocumentMoniker": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Repositories\\Interfaces\\ISessionRepository.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Repositories\\Interfaces\\ISessionRepository.cs",
+              "ToolTip": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Repositories\\Interfaces\\ISessionRepository.cs",
+              "RelativeToolTip": "GymManagementDAL\\Repositories\\Interfaces\\ISessionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T18:48:53.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "IMemberSessionRepository.cs",
+              "DocumentMoniker": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Repositories\\Interfaces\\IMemberSessionRepository.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Repositories\\Interfaces\\IMemberSessionRepository.cs",
+              "ToolTip": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Repositories\\Interfaces\\IMemberSessionRepository.cs",
+              "RelativeToolTip": "GymManagementDAL\\Repositories\\Interfaces\\IMemberSessionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T18:42:53.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "IHealthRecordRepository.cs",
+              "DocumentMoniker": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Repositories\\Interfaces\\IHealthRecordRepository.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Repositories\\Interfaces\\IHealthRecordRepository.cs",
+              "ToolTip": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Repositories\\Interfaces\\IHealthRecordRepository.cs",
+              "RelativeToolTip": "GymManagementDAL\\Repositories\\Interfaces\\IHealthRecordRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T18:41:44.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ITrainerRepository.cs",
+              "DocumentMoniker": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Repositories\\Interfaces\\ITrainerRepository.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Repositories\\Interfaces\\ITrainerRepository.cs",
+              "ToolTip": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Repositories\\Interfaces\\ITrainerRepository.cs",
+              "RelativeToolTip": "GymManagementDAL\\Repositories\\Interfaces\\ITrainerRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T18:35:27.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "IMemberRepository.cs",
+              "DocumentMoniker": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Repositories\\Interfaces\\IMemberRepository.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Repositories\\Interfaces\\IMemberRepository.cs",
+              "ToolTip": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Repositories\\Interfaces\\IMemberRepository.cs",
+              "RelativeToolTip": "GymManagementDAL\\Repositories\\Interfaces\\IMemberRepository.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T16:40:01.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "MemberSessionConfiguration.cs",
+              "DocumentMoniker": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Data\\Configurations\\MemberSessionConfiguration.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Data\\Configurations\\MemberSessionConfiguration.cs",
+              "ToolTip": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Data\\Configurations\\MemberSessionConfiguration.cs",
+              "RelativeToolTip": "GymManagementDAL\\Data\\Configurations\\MemberSessionConfiguration.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAwwBEAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T14:38:10.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "MemberShipConfiguration.cs",
+              "DocumentMoniker": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Data\\Configurations\\MemberShipConfiguration.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Data\\Configurations\\MemberShipConfiguration.cs",
+              "ToolTip": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Data\\Configurations\\MemberShipConfiguration.cs",
+              "RelativeToolTip": "GymManagementDAL\\Data\\Configurations\\MemberShipConfiguration.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAwwBIAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T14:16:26.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "PlanConfiguration.cs",
+              "DocumentMoniker": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Data\\Configurations\\PlanConfiguration.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Data\\Configurations\\PlanConfiguration.cs",
+              "ToolTip": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Data\\Configurations\\PlanConfiguration.cs",
+              "RelativeToolTip": "GymManagementDAL\\Data\\Configurations\\PlanConfiguration.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAIwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T12:42:00.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "SessionConfiguration.cs",
+              "DocumentMoniker": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Data\\Configurations\\SessionConfiguration.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Data\\Configurations\\SessionConfiguration.cs",
+              "ToolTip": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Data\\Configurations\\SessionConfiguration.cs",
+              "RelativeToolTip": "GymManagementDAL\\Data\\Configurations\\SessionConfiguration.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAwwB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T12:53:53.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "TrainerConfiguration.cs",
+              "DocumentMoniker": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Data\\Configurations\\TrainerConfiguration.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Data\\Configurations\\TrainerConfiguration.cs",
+              "ToolTip": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Data\\Configurations\\TrainerConfiguration.cs",
+              "RelativeToolTip": "GymManagementDAL\\Data\\Configurations\\TrainerConfiguration.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAwwBEAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T12:37:08.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "MemberConfiguration.cs",
+              "DocumentMoniker": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Data\\Configurations\\MemberConfiguration.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Data\\Configurations\\MemberConfiguration.cs",
+              "ToolTip": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Data\\Configurations\\MemberConfiguration.cs",
+              "RelativeToolTip": "GymManagementDAL\\Data\\Configurations\\MemberConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T12:22:09.107Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "HealthRecordConfigurtion.cs",
+              "DocumentMoniker": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Data\\Configurations\\HealthRecordConfigurtion.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Data\\Configurations\\HealthRecordConfigurtion.cs",
+              "ToolTip": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Data\\Configurations\\HealthRecordConfigurtion.cs",
+              "RelativeToolTip": "GymManagementDAL\\Data\\Configurations\\HealthRecordConfigurtion.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAwwBsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T13:34:13.733Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "GymUserConfiguration.cs",
+              "DocumentMoniker": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Data\\Configurations\\GymUserConfiguration.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Data\\Configurations\\GymUserConfiguration.cs",
+              "ToolTip": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Data\\Configurations\\GymUserConfiguration.cs",
+              "RelativeToolTip": "GymManagementDAL\\Data\\Configurations\\GymUserConfiguration.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAcwDMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T13:26:28.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "CategoryConfiguration.cs",
+              "DocumentMoniker": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Data\\Configurations\\CategoryConfiguration.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Data\\Configurations\\CategoryConfiguration.cs",
+              "ToolTip": "F:\\FullStackCourse\\Back-End  ( Route )\\Eng Mostafa Hany\\07 ASP .Net MVC\\Session 02\\GymManagementSystemSolution\\GymManagementDAL\\Data\\Configurations\\CategoryConfiguration.cs",
+              "RelativeToolTip": "GymManagementDAL\\Data\\Configurations\\CategoryConfiguration.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAwwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T12:51:41.905Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
