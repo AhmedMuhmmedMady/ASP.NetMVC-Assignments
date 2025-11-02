@@ -1,0 +1,164 @@
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js.map
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css.map
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\Files\categories.json
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\jquery-validation\dist\jquery.validate.min.js
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\js\bootstrap.js.map
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\jquery\dist\jquery.min.map
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\Files\plans.json
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.js
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\jquery\dist\jquery.min.js
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\js\bootstrap.js
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css.map
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css.map
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css.map
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js.map
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\jquery-validation\LICENSE.md
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css.map
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\jquery\dist\jquery.slim.min.js
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\css\site.css
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\jquery\dist\jquery.slim.js
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\jquery\LICENSE.txt
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\jquery-validation\dist\additional-methods.min.js
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\css\bootstrap.css.map
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\css\bootstrap.css
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css.map
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css.map
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\jquery-validation\dist\additional-methods.js
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\css\style.css
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\jquery\dist\jquery.slim.min.map
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\Images\icon.svg
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\js\site.js
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\Images\why us images.svg
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js.map
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\Images\star.svg
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js.map
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\jquery-validation\dist\jquery.validate.js
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css.map
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\jquery\dist\jquery.js
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\favicon.ico
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css.map
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css.map
+wwwroot\css\site.css
+wwwroot\css\style.css
+wwwroot\favicon.ico
+wwwroot\Files\categories.json
+wwwroot\Files\plans.json
+wwwroot\Images\about p1.jpg
+wwwroot\Images\about p2.jpg
+wwwroot\Images\about p3.jpg
+wwwroot\Images\action dots.jpg
+wwwroot\Images\card-header.jpg
+wwwroot\Images\dumbbell.jpg
+wwwroot\Images\edit.jpg
+wwwroot\Images\Ellipse 7.jpg
+wwwroot\Images\facebook-f.jpg
+wwwroot\Images\feature icon.jpg
+wwwroot\Images\icon.jpg
+wwwroot\Images\icon.svg
+wwwroot\Images\info 1.jpg
+wwwroot\Images\line-md_phone-filled.jpg
+wwwroot\Images\logo.jpg
+wwwroot\Images\mdi_whatsapp.jpg
+wwwroot\Images\message icon.jpg
+wwwroot\Images\person.jpg
+wwwroot\Images\phone icon.jpg
+wwwroot\Images\search icon.jpg
+wwwroot\Images\star.svg
+wwwroot\Images\Theo Vance.jpg
+wwwroot\Images\twitter.jpg
+wwwroot\Images\User.jpg
+wwwroot\Images\why us images.jpg
+wwwroot\Images\why us images.svg
+wwwroot\Images\workout 1.jpg
+wwwroot\Images\workout 2.jpg
+wwwroot\Images\workout 3.jpg
+wwwroot\Images\x-circle 1.jpg
+wwwroot\js\site.js
+wwwroot\lib\bootstrap\dist\css\bootstrap.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.min.js.map
+wwwroot\lib\bootstrap\LICENSE
+wwwroot\lib\jquery\dist\jquery.js
+wwwroot\lib\jquery\dist\jquery.min.js
+wwwroot\lib\jquery\dist\jquery.min.map
+wwwroot\lib\jquery\dist\jquery.slim.js
+wwwroot\lib\jquery\dist\jquery.slim.min.js
+wwwroot\lib\jquery\dist\jquery.slim.min.map
+wwwroot\lib\jquery\LICENSE.txt
+wwwroot\lib\jquery-validation\dist\additional-methods.js
+wwwroot\lib\jquery-validation\dist\additional-methods.min.js
+wwwroot\lib\jquery-validation\dist\jquery.validate.js
+wwwroot\lib\jquery-validation\dist\jquery.validate.min.js
+wwwroot\lib\jquery-validation\LICENSE.md
+wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.js
+wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js
+wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt

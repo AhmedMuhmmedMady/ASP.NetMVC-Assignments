@@ -1,0 +1,25 @@
+C:\Users\AFAQE\Desktop\GymManagmentSystemSolution-master\GymManagEmentDAL\bin\Debug\net9.0\GymManagementDAL.deps.json
+C:\Users\AFAQE\Desktop\GymManagmentSystemSolution-master\GymManagEmentDAL\bin\Debug\net9.0\GymManagementDAL.dll
+C:\Users\AFAQE\Desktop\GymManagmentSystemSolution-master\GymManagEmentDAL\bin\Debug\net9.0\GymManagementDAL.pdb
+C:\Users\AFAQE\Desktop\GymManagmentSystemSolution-master\GymManagEmentDAL\obj\Debug\net9.0\GymManagementDAL.csproj.AssemblyReference.cache
+C:\Users\AFAQE\Desktop\GymManagmentSystemSolution-master\GymManagEmentDAL\obj\Debug\net9.0\GymManagementDAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AFAQE\Desktop\GymManagmentSystemSolution-master\GymManagEmentDAL\obj\Debug\net9.0\GymManagementDAL.AssemblyInfoInputs.cache
+C:\Users\AFAQE\Desktop\GymManagmentSystemSolution-master\GymManagEmentDAL\obj\Debug\net9.0\GymManagementDAL.AssemblyInfo.cs
+C:\Users\AFAQE\Desktop\GymManagmentSystemSolution-master\GymManagEmentDAL\obj\Debug\net9.0\GymManagementDAL.csproj.CoreCompileInputs.cache
+C:\Users\AFAQE\Desktop\GymManagmentSystemSolution-master\GymManagEmentDAL\obj\Debug\net9.0\GymManagementDAL.sourcelink.json
+C:\Users\AFAQE\Desktop\GymManagmentSystemSolution-master\GymManagEmentDAL\obj\Debug\net9.0\GymManagementDAL.dll
+C:\Users\AFAQE\Desktop\GymManagmentSystemSolution-master\GymManagEmentDAL\obj\Debug\net9.0\refint\GymManagementDAL.dll
+C:\Users\AFAQE\Desktop\GymManagmentSystemSolution-master\GymManagEmentDAL\obj\Debug\net9.0\GymManagementDAL.pdb
+C:\Users\AFAQE\Desktop\GymManagmentSystemSolution-master\GymManagEmentDAL\obj\Debug\net9.0\ref\GymManagementDAL.dll
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagEmentDAL\bin\Debug\net9.0\GymManagementDAL.deps.json
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagEmentDAL\bin\Debug\net9.0\GymManagementDAL.dll
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagEmentDAL\bin\Debug\net9.0\GymManagementDAL.pdb
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagEmentDAL\obj\Debug\net9.0\GymManagementDAL.csproj.AssemblyReference.cache
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagEmentDAL\obj\Debug\net9.0\GymManagementDAL.GeneratedMSBuildEditorConfig.editorconfig
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagEmentDAL\obj\Debug\net9.0\GymManagementDAL.AssemblyInfoInputs.cache
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagEmentDAL\obj\Debug\net9.0\GymManagementDAL.AssemblyInfo.cs
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagEmentDAL\obj\Debug\net9.0\GymManagementDAL.csproj.CoreCompileInputs.cache
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagEmentDAL\obj\Debug\net9.0\GymManagementDAL.dll
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagEmentDAL\obj\Debug\net9.0\refint\GymManagementDAL.dll
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagEmentDAL\obj\Debug\net9.0\GymManagementDAL.pdb
+F:\FullStackCourse\Back-End  ( Route )\Eng Mostafa Hany\07 ASP .Net MVC\Session 07\GymManagmentSystemSolution\GymManagEmentDAL\obj\Debug\net9.0\ref\GymManagementDAL.dll
